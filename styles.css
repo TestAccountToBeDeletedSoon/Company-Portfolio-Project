@@ -1,0 +1,391 @@
+html{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+li{
+    list-style: none;
+}
+body {
+  background-color: #F5F5F5;
+  color: #333333;
+  font-family: Arial, sans-serif;
+}
+
+.headerTitle img{
+    height: auto;
+    width: 11vw;
+    max-width: 150px;
+    left: 10px;
+    position: absolute;
+    white-space: wrap;
+}
+
+.headerTitle span{
+    color: #C5A300;
+}
+
+.headerTitle{
+    background-color: white;
+    font-size: 20px;
+    padding: 5px 10px;
+    z-index: 1;
+    position: fixed;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    top: 0;
+}
+
+.headerTitle h2{
+    text-align: center;
+    color: black;
+    animation: changingColors 2s infinite;
+}
+
+.Menu {
+  overflow: hidden;
+  background-color: #333;
+  margin-top: 130px;
+}
+
+.Menu a {
+  float: left;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.parentDropDown {
+  float: left;
+  overflow: hidden;
+}
+
+.parentDropDown .childDropDown {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.Menu a:hover, .dropdown:hover .dropbtn {
+  background-color: #555;
+}
+
+.childDropDown {
+  display: none;
+  position: absolute;
+  background-color: #333;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+  top: 25%;
+}
+
+.childDropDown a {
+  float: none;
+  color: color;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.childDropDown a:hover {
+  background-color: #555;
+}
+
+.parentDropDown:hover .childDropDown{
+  display: block;
+  background-color: #333;
+}
+
+.images{
+    text-align: center;
+    margin: 80px 0;
+    white-space: nowrap;
+}
+
+.images li{
+    list-style-type: none;
+    width: 40%;
+    margin: 20px 5%;
+    display: inline-block;
+    position: relative;
+}
+
+.homeImg{
+    max-width: 100%;
+}
+
+.homeImg img{
+    width: 100%;
+    height: 50vh;
+}
+
+.Menu a.active{
+    color: #C5A300;
+}
+
+.homeImages{
+    position: relative;
+    opacity: 0.5;
+}
+
+.images li:hover .homeImagesText{
+    opacity: 0;
+}
+
+.description{
+    display: none;
+    background-color: white;
+    position: absolute;
+    font-size: 10px;
+    color: black;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    white-space: wrap;
+}
+
+.images li:hover .description, .images li:hover .homeImages {
+    display: block;  
+    opacity: 1.0;
+}
+
+.homeImagesText{
+    background-color: white;
+    position: absolute;
+    font-size: 30px;
+    color: black;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    white-space: wrap;
+}
+
+.images li img{
+    max-width: 100%;
+}
+
+main{
+    max-width: 100%;
+    width: 1200px;
+    margin: 80px auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+footer{
+    background-color: #C5A300;
+    width: 100%;
+    color: white;
+    background-color: black;
+}
+
+footer section{
+    max-width: 100%;
+    width: 1200px;
+    margin: 0 auto;
+    padding: 10px 5px;
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+.disclaimer{
+    color: #C5A300;
+    font-size: 16px;
+}
+
+.arrowUp{
+    font-size: 24px;
+    text-align: center;
+    width: 3vw;
+    height: 5vh;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color: black;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.arrowUp:hover{
+    animation: bouncing 1s infinite;
+}
+
+.game{
+    color: #C5A300;
+}
+
+.images .gameImages{
+    width: 100%;
+    height: 300px; 
+    display: block;
+    border-radius: 10px;
+    opacity: 0.5;
+    position: relative;
+}
+
+.gameImagesText{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    white-space: wrap;
+    background-color: white;
+}
+
+.images .gameImages:hover{
+    opacity: 1.0;
+}
+
+.images li:hover .gameImagesText{
+    opacity: 0;
+}
+
+.staffContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 3vw;
+  justify-items: center;
+  align-items: center;
+  margin-top: 60px;
+}
+
+.staffMember {
+  text-align: center;
+  position: relative;
+}
+
+.aboutImages {
+  width: 15vw;
+  height: 15vw;
+  max-width: 220px;
+  max-height: 220px;
+  min-width: 120px;
+  min-height: 120px;
+  border-radius: 50%;
+  border: 7px solid #C5A300;
+  object-fit: cover;
+}
+
+.aboutImagesText {
+  color: #333;
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.sourcesLogos{
+    display: flex;
+    justify-content: left;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.sourcesLogos img{
+    width: 4vw;
+    height: 8vh;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+@keyframes bouncing {
+    0%, 100%{transform: translateY(0);}
+    50%{transform: translateY(-10px);}
+}
+
+@media screen and (max-width: 1400px) {
+    .headerTitle{
+        font-size: 60px;
+    }
+    .headerTitle{
+
+    }
+    nav li{
+        font-size: 18px;
+    }
+
+}
+
+@media screen and (max-width: 960px) {
+    .headerTitle{
+        font-size: 1.2em;
+    }
+    nav li{
+        font-size: 18px;
+    }
+    .description{
+        font-size: 8px;
+    }
+    footer section{
+        padding: 40px 20px;
+    }
+    .homeImagesText{
+        font-size: 24px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .headerTitle{
+        text-align:center;
+        position:relative;
+        padding:10px;
+        font-size: 1em;
+    }
+    .description{
+        font-size: 8px;
+    }
+
+    .homeImagesText{
+        font-size: 14px;
+    }
+
+    .headerTitle h2{
+        font-size: 18px;
+    }
+    .headerTitle br{
+        display: none;
+    }
+    .headerTitle span{
+        font-size: 1em;
+    }
+    nav li{
+        font-size: 18px;
+    }
+    li img{
+        width:100%;
+        margin: 20px auto;
+        display: block;
+    }
+    .Menu{
+        margin-top: 0;
+    }
+    footer section{
+        padding: 40px 20px;
+    }
+}
